@@ -1,0 +1,49 @@
+.coding-start-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at top left, rgba(251, 191, 36, 0.16), transparent 25%),
+    linear-gradient(180deg, #fff9ec 0%, #f4efe6 100%);
+}
+
+.coding-start-card {
+  width: min(560px, 100%);
+  padding: 36px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #efdfbf;
+  box-shadow: 0 20px 50px rgba(148, 163, 184, 0.16);
+  text-align: center;
+}
+
+.coding-start-kicker {
+  margin: 0 0 8px;
+  color: #c2410c;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.coding-start-card h2 {
+  margin: 0;
+  color: #111827;
+}
+
+.coding-start-card p {
+  color: #475569;
+  line-height: 1.7;
+  margin: 14px 0 24px;
+}
+
+.coding-start-card button {
+  border: 0;
+  border-radius: 14px;
+  padding: 14px 24px;
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}

@@ -1,0 +1,368 @@
+.cc-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top right, rgba(245, 158, 11, 0.14), transparent 28%),
+    linear-gradient(180deg, #fffdf8 0%, #f4f1e8 100%);
+  color: #1e293b;
+  padding: 24px;
+}
+
+.cc-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.cc-kicker {
+  margin: 0 0 6px;
+  color: #b45309;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.cc-topbar h2 {
+  margin: 0;
+  font-size: 28px;
+  color: #111827;
+}
+
+.cc-topbar-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cc-chip {
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  background: #fff;
+  border: 1px solid #e7dcc7;
+  box-shadow: 0 6px 16px rgba(148, 163, 184, 0.12);
+}
+
+.cc-chip.warn {
+  color: #b91c1c;
+}
+
+.cc-chip.lock {
+  color: #065f46;
+}
+
+.cc-chip.warn-soft {
+  color: #92400e;
+}
+
+.cc-body {
+  display: grid;
+  grid-template-columns: minmax(320px, 40%) minmax(420px, 60%);
+  gap: 18px;
+}
+
+.cc-panel-card,
+.cc-editor-panel {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #eadfcb;
+  border-radius: 20px;
+  box-shadow: 0 18px 40px rgba(148, 163, 184, 0.12);
+}
+
+.cc-problem-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+
+.cc-sidebar-stack {
+  display: grid;
+  gap: 12px;
+}
+
+.cc-panel-card {
+  padding: 20px;
+}
+
+.cc-problem-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.cc-problem-badge,
+.cc-difficulty,
+.cc-verdict {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.cc-problem-badge {
+  background: #fff4d6;
+  color: #92400e;
+}
+
+.cc-difficulty {
+  background: #f3f4f6;
+  color: #475569;
+}
+
+.cc-description,
+.cc-statement-block pre,
+.cc-output,
+.cc-console-input,
+.cc-editor {
+  font-family: "Consolas", "Courier New", monospace;
+}
+
+.cc-description {
+  white-space: pre-wrap;
+  line-height: 1.65;
+  font-size: 14px;
+}
+
+.cc-statement-block {
+  margin-top: 16px;
+}
+
+.cc-statement-block h4,
+.cc-console-head h4 {
+  margin: 0 0 10px;
+  color: #0f172a;
+}
+
+.cc-statement-block pre,
+.cc-output {
+  white-space: pre-wrap;
+  margin: 0;
+  padding: 14px;
+  border-radius: 14px;
+  background: #fff9ef;
+  border: 1px solid #efdfbf;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.cc-samples {
+  display: grid;
+  gap: 12px;
+}
+
+.cc-sample-card {
+  border-radius: 16px;
+  border: 1px solid #ede3d4;
+  padding: 14px;
+  background: #ffffff;
+}
+
+.cc-sample-card label {
+  display: block;
+  margin: 10px 0 6px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.cc-question-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(44px, 1fr));
+  gap: 10px;
+}
+
+.cc-question-grid button {
+  border: 1px solid #dfcfb5;
+  background: #fff9ef;
+  border-radius: 12px;
+  padding: 10px 0;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.cc-question-grid button.active {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: white;
+  border-color: transparent;
+}
+
+.cc-editor-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.cc-editor-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 20px;
+  border-bottom: 1px solid #f0e5d1;
+  background: linear-gradient(180deg, #fffdf8 0%, #fff7eb 100%);
+}
+
+.cc-toolbar-left,
+.cc-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cc-editor-label {
+  font-weight: 700;
+}
+
+.cc-editor-toolbar select,
+.cc-toolbar-actions button {
+  border-radius: 12px;
+  border: 1px solid #dfcfb5;
+  padding: 10px 14px;
+  font-weight: 700;
+}
+
+.cc-toolbar-actions button {
+  cursor: pointer;
+}
+
+.cc-toolbar-actions .primary {
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+  border-color: transparent;
+  color: white;
+}
+
+.cc-toolbar-actions .ghost {
+  background: white;
+  color: #111827;
+}
+
+.cc-editor {
+  min-height: 380px;
+  border: 0;
+  border-bottom: 1px solid #f0e5d1;
+  resize: vertical;
+  padding: 22px;
+  font-size: 14px;
+  line-height: 1.7;
+  background:
+    linear-gradient(transparent 31px, rgba(203, 213, 225, 0.2) 32px),
+    linear-gradient(90deg, rgba(251, 191, 36, 0.08) 0, rgba(251, 191, 36, 0.08) 56px, transparent 56px);
+  background-size: 100% 32px, 100% 100%;
+  color: #0f172a;
+}
+
+.cc-bottom-panels {
+  display: grid;
+  grid-template-columns: minmax(220px, 34%) minmax(260px, 66%);
+  gap: 0;
+}
+
+.cc-console-card {
+  min-height: 220px;
+  padding: 18px 20px;
+}
+
+.cc-console-card:first-child {
+  border-right: 1px solid #f0e5d1;
+}
+
+.cc-console-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.cc-console-head span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.cc-console-input {
+  width: 100%;
+  min-height: 140px;
+  resize: vertical;
+  border: 1px solid #e7d9bf;
+  border-radius: 14px;
+  padding: 14px;
+  background: #fff;
+}
+
+.cc-output {
+  min-height: 140px;
+  background: #161616;
+  color: #f8fafc;
+  border: 1px solid #232323;
+}
+
+.cc-verdict {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.cc-verdict.success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.cc-verdict.error {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.cc-verdict.info {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+@media (max-width: 1080px) {
+  .cc-body {
+    grid-template-columns: 1fr;
+  }
+
+  .cc-bottom-panels {
+    grid-template-columns: 1fr;
+  }
+
+  .cc-console-card:first-child {
+    border-right: 0;
+    border-bottom: 1px solid #f0e5d1;
+  }
+}
+
+@media (max-width: 720px) {
+  .cc-shell {
+    padding: 14px;
+  }
+
+  .cc-topbar,
+  .cc-editor-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cc-topbar h2 {
+    font-size: 22px;
+  }
+
+  .cc-toolbar-actions {
+    width: 100%;
+  }
+
+  .cc-toolbar-actions button {
+    flex: 1;
+  }
+}

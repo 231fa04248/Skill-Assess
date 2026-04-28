@@ -1,0 +1,44 @@
+{
+  "name": "online-exam-portal",
+  "version": "1.0.0",
+  "private": true,
+  "homepage": "./",
+  "main": "electron/main.js",
+  "dependencies": {
+    "@tensorflow-models/blazeface": "^0.1.0",
+    "@tensorflow-models/coco-ssd": "^2.2.3",
+    "@tensorflow/tfjs": "^4.22.0",
+    "axios": "^1.13.6",
+    "chart.js": "^4.5.1",
+    "mongodb": "^7.1.0",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.3.1",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^7.13.0",
+    "react-scripts": "^5.0.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "secure-browser": "node electron/launch.js",
+    "secure-browser:dev": "node electron/dev-runner.js",
+    "backend:start": "npm --prefix backend start"
+  },
+  "devDependencies": {
+    "electron": "^29.4.6"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

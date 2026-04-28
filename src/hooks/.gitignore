@@ -1,0 +1,6 @@
+node_modules/
+.env
+build/
+backups/
+frontend.err.log
+frontend.out.log
